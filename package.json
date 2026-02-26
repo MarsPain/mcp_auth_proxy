@@ -1,0 +1,24 @@
+{
+  "name": "mcp-auth-proxy",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.mjs",
+    "start:bg": "bash ./scripts/start-bg.sh",
+    "stop:bg": "bash ./scripts/stop-bg.sh",
+    "status:bg": "bash ./scripts/status-bg.sh",
+    "logs:bg": "tail -f ./.run/mcp-auth-proxy.log"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "http-proxy-middleware": "^3.0.5",
+    "undici": "^7.22.0",
+    "zod": "^4.3.6"
+  }
+}
